@@ -72,6 +72,8 @@ def load_artifacts():
     preprocessor = joblib.load(ROOT / "preprocessor.pkl")
     model = joblib.load(ROOT / "xgboost_model.pkl")
     threshold = float(joblib.load(ROOT / "threshold.pkl"))
+    st.write("DEBUG - Online loaded threshold:", threshold)
+    
     return preprocessor, model, threshold
 
 
